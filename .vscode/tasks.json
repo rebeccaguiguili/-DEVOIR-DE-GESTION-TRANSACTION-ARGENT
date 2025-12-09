@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Exécuter le projet ASP.NET Core",
+			"command": "dotnet run --project \"c:\\Users\\CHEIKH SEYE\\Desktop\\DEVOIR CSHARP\\DEVOIR DE GESTION TRANSACTION ARGENT\\DEVOIR DE GESTION TRANSACTION ARGENT\\DEVOIR DE GESTION TRANSACTION ARGENT.csproj\"",
+			"group": "build",
+			"problemMatcher": [
+				"$msCompile"
+			]
+		}
+	]
+}

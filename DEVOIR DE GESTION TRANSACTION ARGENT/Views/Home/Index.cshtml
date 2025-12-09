@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Rechercher un compte";
+}
+
+<div class="container mt-4">
+    <h2>Rechercher un compte</h2>
+    <form asp-action="Index" method="post" class="row g-3">
+        <div class="col-auto">
+            <input type="text" name="accountNumber" class="form-control" placeholder="N° de compte (ex: C00123456)" />
+        </div>
+        <div class="col-auto">
+            <button type="submit" class="btn btn-primary">Rechercher</button>
+        </div>
+    </form>
+</div>
